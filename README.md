@@ -9,5 +9,5 @@ You can find my model repositories over on [HuggingFace](https://huggingface.co/
 If you found my work helpful or like what I do, you are welcome to support me through the links below:
 
 - [GitHub Sponsors](https://github.com/sponsors/alexwkleung)
-- [Ko-Fi](https://ko-fi.com/alexwkleung)
-- [Buy Me A Coffee](https://buymeacoffee.com/alexwkleung)
+- [Ko-fi](https://ko-fi.com/alexwkleung)
+- [Buy Me a Coffee](https://buymeacoffee.com/alexwkleung)
