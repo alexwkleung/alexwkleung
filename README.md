@@ -4,7 +4,7 @@ I'm a developer and independent researcher focusing on work within the local LLM
 
 You can find my model repositories over on [HuggingFace](https://huggingface.co/alexwkleung).
 
-## Supporting my Work
+## Supporting my work
 
 If you found my work helpful or like what I do, you are welcome to support me through the links below:
 
