@@ -1,7 +1,7 @@
 I'm a developer and independent researcher in the local LLM and ML space.
 
 - [Reika](https://github.com/alexwkleung/reika): a coding agent CLI designed around small local models.
-- My quants and abliterated models are on [Hugging Face](https://huggingface.co/alexwkleung), with mirrors on [ModelScope](https://modelscope.cn/profile/alexwkleung).
+- My quants and abliterated models are on [Hugging Face](https://huggingface.co/alexwkleung).
 
 If you'd like to get in touch or talk privately, email me at hello@alexwkleung.com.
 
